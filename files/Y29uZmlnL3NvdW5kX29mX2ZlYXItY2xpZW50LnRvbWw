@@ -1,0 +1,22 @@
+
+#=== Sound Volume Settings ===
+[volume]
+	#Master volume multiplier for all ambient sounds (0.0 to 2.0)
+	#Range: 0.0 ~ 2.0
+	masterVolume = 1.0
+	#Volume multiplier for whisper sounds
+	#Range: 0.0 ~ 2.0
+	whisperVolume = 0.8
+	#Volume multiplier for breathing sounds
+	#Range: 0.0 ~ 2.0
+	breathingVolume = 1.0
+	#Volume multiplier for footstep sounds
+	#Range: 0.0 ~ 2.0
+	footstepsVolume = 1.0
+	#Volume multiplier for cave scream sounds
+	#Range: 0.0 ~ 2.0
+	caveScreamVolume = 1.2
+	#Volume multiplier for approaching sounds (footsteps/blocks)
+	#Range: 0.0 ~ 2.0
+	approachingSoundVolume = 1.0
+

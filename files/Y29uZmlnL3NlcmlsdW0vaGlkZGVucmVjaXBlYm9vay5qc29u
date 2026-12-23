@@ -1,0 +1,19 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Hidden Recipe Book -> Config",
+	"Enable Hidden Recipe Book": {
+		"//": "Whether Hidden Recipe Book is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"shouldHideRecipeBook": {
+		"//": "If the recipe book should be hidden by default on first launch of the client.",
+		"value": true
+	},
+	"allowRecipeBookToggleHotkey": {
+		"//": "If the recipe book visibility can be toggled with the hotkey.",
+		"value": true
+	},
+	"showMessageOnRecipeBookToggle": {
+		"//": "If a message should be sent whenever the recipe book is shown/hidden.",
+		"value": false
+	}
+}

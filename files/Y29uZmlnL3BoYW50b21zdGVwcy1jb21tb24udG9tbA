@@ -1,0 +1,20 @@
+#Master switch for the phantom footstep effect.
+enabled = true
+#Minimum ticks (20 ticks/second) between phantom footstep sequences for a given player.
+#Default of 14400 is 12 minutes.
+#Range: > 20
+minIntervalTicks = 14400
+#Maximum ticks (20 ticks/second) between phantom footstep sequences for a given player.
+#Default of 36000 is 30 minutes; random scheduling is biased toward longer gaps.
+#Range: > 20
+maxIntervalTicks = 36000
+#Minimum horizontal distance (in blocks) from the player the fake footstep can play at.
+#Range: 1.0 ~ 64.0
+minRadius = 3.0
+#Maximum horizontal distance (in blocks) from the player the fake footstep can play at.
+#Range: 1.0 ~ 64.0
+maxRadius = 8.0
+#Volume multiplier applied on top of the ground block's own step-sound volume.
+#Range: 0.0 ~ 5.0
+volume = 1.0
+
