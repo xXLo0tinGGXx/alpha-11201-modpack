@@ -32,7 +32,7 @@ $T = @{
   'lang_en_name' = @{ en = 'RW5nbGlzaA=='; pl = 'RW5nbGlzaA=='; ru = 'RW5nbGlzaA==' }
   'lang_pl_name' = @{ en = 'UG9sc2tp'; pl = 'UG9sc2tp'; ru = 'UG9sc2tp' }
   'lang_ru_name' = @{ en = '0KDRg9GB0YHQutC40Lk='; pl = '0KDRg9GB0YHQutC40Lk='; ru = '0KDRg9GB0YHQutC40Lk=' }
-  'choose' = @{ en = 'WW91ciBjaG9pY2U6IA=='; pl = 'VHfDs2ogd3liw7NyOiA='; ru = '0JLQsNGIINCy0YvQsdC+0YA6IA==' }
+  'choose' = @{ en = 'WW91ciBjaG9pY2U='; pl = 'VHfDs2ogd3liw7Ny'; ru = '0JLQsNGIINCy0YvQsdC+0YA=' }
   'invalid' = @{ en = 'SW52YWxpZCBjaG9pY2UuIFRyeSBhZ2Fpbi4='; pl = 'TmllcHJhd2lkxYJvd3kgd3liw7NyLiBTcHLDs2J1aiBwb25vd25pZS4='; ru = '0J3QtdCy0LXRgNC90YvQuSDQstGL0LHQvtGALiDQn9C+0L/RgNC+0LHRg9C50YLQtSDRgdC90L7QstCwLg==' }
   'launcher_title' = @{ en = 'U2VsZWN0IHlvdXIgbGF1bmNoZXI6'; pl = 'V3liaWVyeiBzd8OzaiBsYXVuY2hlcjo='; ru = '0JLRi9Cx0LXRgNC40YLQtSDQstCw0Ygg0LvQsNGD0L3Rh9C10YA6' }
   'lname_1' = @{ en = 'TWluZWNyYWZ0IExhdW5jaGVyIChvZmZpY2lhbCBsYXVuY2hlcik='; pl = 'TWluZWNyYWZ0IExhdW5jaGVyIChvZmljamFsbnkgbGF1bmNoZXIp'; ru = 'TWluZWNyYWZ0IExhdW5jaGVyICjQvtGE0LjRhtC40LDQu9GM0L3Ri9C5INC70LDRg9C90YfQtdGAKQ==' }
@@ -43,11 +43,11 @@ $T = @{
   'instance_title' = @{ en = 'RW50ZXIgdGhlIGZ1bGwgcGF0aCB0byB0aGUgaW5zdGFuY2UgZm9sZGVyOg=='; pl = 'UG9kYWogcGXFgm7EhSDFm2NpZcW8a8SZIGRvIGZvbGRlcnUgaW5zdGFuY2ppOg=='; ru = '0JLQstC10LTQuNGC0LUg0L/QvtC70L3Ri9C5INC/0YPRgtGMINC6INC/0LDQv9C60LUg0LjQvdGB0YLQsNC90YHQsDo=' }
   'instance_hint' = @{ en = 'KFlvdSBjYW4gZHJhZyBhbmQgZHJvcCB0aGUgZm9sZGVyIGhlcmUuIEV4YW1wbGU6'; pl = 'KE1vxbxlc3ogcHJ6ZWNpxIVnbsSFxIcgaSB1cHXFm2NpxIcgZm9sZGVyIHR1dGFqLiBQcnp5a8WCYWQ6'; ru = 'KNCS0Ysg0LzQvtC20LXRgtC1INC/0LXRgNC10YLQsNGJ0LjRgtGMINC/0LDQv9C60YMg0YHRjtC00LAuINCf0YDQuNC80LXRgDo=' }
   'path_invalid' = @{ en = 'VGhlIHBhdGggZG9lcyBub3QgZXhpc3Qgb3IgaXMgbm90IGEgZm9sZGVyLiBUcnkgYWdhaW4u'; pl = 'xZpjaWXFvGthIG5pZSBpc3RuaWVqZSBsdWIgbmllIGplc3QgZm9sZGVyZW0uIFNwcsOzYnVqIHBvbm93bmllLg=='; ru = '0J/Rg9GC0Ywg0L3QtSDRgdGD0YnQtdGB0YLQstGD0LXRgiDQuNC70Lgg0L3QtSDRj9Cy0LvRj9C10YLRgdGPINC/0LDQv9C60L7QuS4g0J/QvtC/0YDQvtCx0YPQudGC0LUg0YHQvdC+0LLQsC4=' }
-  'instance_prompt' = @{ en = 'SW5zdGFuY2UgcGF0aDog'; pl = 'xZpjaWXFvGthIGluc3RhbmNqaTog'; ru = '0J/Rg9GC0Ywg0Log0LjQvdGB0YLQsNC90YHRgzog' }
+  'instance_prompt' = @{ en = 'SW5zdGFuY2UgcGF0aA=='; pl = 'xZpjaWXFvGthIGluc3RhbmNqaQ=='; ru = '0J/Rg9GC0Ywg0Log0LjQvdGB0YLQsNC90YHRgw==' }
   'info_title' = @{ en = 'SW5mb3JtYXRpb24='; pl = 'SW5mb3JtYWNqYQ=='; ru = '0JjQvdGE0L7RgNC80LDRhtC40Y8=' }
   'info_text' = @{ en = 'SW5mb3JtYXRpb24gbm90ZQoKVGhlIG1vZHBhY2sgd2lsbCBhZmZlY3QgdGhlIG1vZHMsIGNvbmZpZ3MsIHNldHRpbmdzIGFuZCBvdGhlciBmaWxlcyBpbnNpZGUgeW91ciBjaG9zZW4gaW5zdGFuY2UuCkJhY2t1cCBjb3BpZXMgb2YgZXZlcnl0aGluZyB0aGF0IHdpbGwgYmUgYWZmZWN0ZWQgd2lsbCBiZSBjcmVhdGVkIGJlZm9yZSBpbnN0YWxsYXRpb24uCgpXQVJOSU5HOiBDbG9zaW5nIG9yIGludGVycnVwdGluZyB0aGUgaW5zdGFsbGVyIHdoaWxlIGl0IGlzIHJ1bm5pbmcgY2FuIGNhdXNlIHRoZSBmaWxlcyB0byBiZWNvbWUgY29ycnVwdGVkLgoKWW91IHdpbGwgaGF2ZSBhIDEwIHNlY29uZCBjb3VudGRvd24gYmVmb3JlIHlvdSBjYW4gY29udGludWUu'; pl = 'Tm90YXRrYSBpbmZvcm1hY3lqbmEKCk1vZHBhY2sgem1vZHlmaWt1amUgbW9keSwga29uZmlndXJhY2plLCB1c3Rhd2llbmlhIGkgaW5uZSBwbGlraSB3IHd5YnJhbmVqIGluc3RhbmNqaS4KUHJ6ZWQgaW5zdGFsYWNqxIUgem9zdGFuxIUgdXR3b3J6b25lIGtvcGllIHphcGFzb3dlIHdzenlzdGtpZWdvLCBjbyB6b3N0YW5pZSB6bWllbmlvbmUuCgpPU1RSWkXFu0VOSUU6IFphbWtuacSZY2llIGx1YiBwcnplcndhbmllIGluc3RhbGF0b3JhIHcgdHJha2NpZSBkemlhxYJhbmlhIG1vxbxlIHNwb3dvZG93YcSHIHVzemtvZHplbmllIHBsaWvDs3cuCgpQcnplZCBrb250eW51b3dhbmllbSByb3pwb2N6bmllIHNpxJkgMTAtc2VrdW5kb3dlIG9kbGljemFuaWUu'; ru = '0JjQvdGE0L7RgNC80LDRhtC40L7QvdC90LDRjyDQt9Cw0LzQtdGC0LrQsAoK0JzQvtC00L/QsNC6INC40LfQvNC10L3QuNGCINC80L7QtNGLLCDQutC+0L3RhNC40LPRg9GA0LDRhtC40LgsINC90LDRgdGC0YDQvtC50LrQuCDQuCDQtNGA0YPQs9C40LUg0YTQsNC50LvRiyDQsiDQstGL0LHRgNCw0L3QvdC+0Lwg0LjQvdGB0YLQsNC90YHQtS4K0J/QtdGA0LXQtCDRg9GB0YLQsNC90L7QstC60L7QuSDQsdGD0LTRg9GCINGB0L7Qt9C00LDQvdGLINGA0LXQt9C10YDQstC90YvQtSDQutC+0L/QuNC4INCy0YHQtdCz0L4sINGH0YLQviDQsdGD0LTQtdGCINC30LDRgtGA0L7QvdGD0YLQvi4KCtCS0J3QmNCc0JDQndCY0JU6INCX0LDQutGA0YvRgtC40LUg0LjQu9C4INC/0YDQtdGA0YvQstCw0L3QuNC1INGD0YHRgtCw0L3QvtCy0YnQuNC60LAg0LLQviDQstGA0LXQvNGPINGA0LDQsdC+0YLRiyDQvNC+0LbQtdGCINC/0YDQuNCy0LXRgdGC0Lgg0Log0L/QvtCy0YDQtdC20LTQtdC90LjRjiDRhNCw0LnQu9C+0LIuCgrQn9C10YDQtdC0INC/0YDQvtC00L7Qu9C20LXQvdC40LXQvCDQvdCw0YfQvdGR0YLRgdGPIDEwLdGB0LXQutGD0L3QtNC90YvQuSDQvtCx0YDQsNGC0L3Ri9C5INC+0YLRgdGH0ZHRgi4=' }
   'countdown' = @{ en = 'Q291bnRkb3duOg=='; pl = 'T2RsaWN6YW5pZTo='; ru = '0J7QsdGA0LDRgtC90YvQuSDQvtGC0YHRh9GR0YI6' }
-  'agree_prompt' = @{ en = 'VHlwZSBleGFjdGx5ICJJIGFncmVlIGFuZCB1bmRlcnN0YW5kIHRoZSBkYW5nZXJzIiB0byBjb250aW51ZTog'; pl = 'V3Bpc3ogZG9rxYJhZG5pZSAiSSBhZ3JlZSBhbmQgdW5kZXJzdGFuZCB0aGUgZGFuZ2VycyIsIGFieSBrb250eW51b3dhxIc6IA=='; ru = '0JLQstC10LTQuNGC0LUg0YLQvtGH0L3QviAiSSBhZ3JlZSBhbmQgdW5kZXJzdGFuZCB0aGUgZGFuZ2VycyIsINGH0YLQvtCx0Ysg0L/RgNC+0LTQvtC70LbQuNGC0Yw6IA==' }
+  'agree_prompt' = @{ en = 'VHlwZSBleGFjdGx5ICJJIGFncmVlIGFuZCB1bmRlcnN0YW5kIHRoZSBkYW5nZXJzIiB0byBjb250aW51ZQ=='; pl = 'V3Bpc3ogZG9rxYJhZG5pZSAiSSBhZ3JlZSBhbmQgdW5kZXJzdGFuZCB0aGUgZGFuZ2VycyIsIGFieSBrb250eW51b3dhxIc='; ru = '0JLQstC10LTQuNGC0LUg0YLQvtGH0L3QviAiSSBhZ3JlZSBhbmQgdW5kZXJzdGFuZCB0aGUgZGFuZ2VycyIsINGH0YLQvtCx0Ysg0L/RgNC+0LTQvtC70LbQuNGC0Yw=' }
   'agree_wrong' = @{ en = 'VGhlIHBocmFzZSB3YXMgbm90IGVudGVyZWQgY29ycmVjdGx5LiBUcnkgYWdhaW4u'; pl = 'RnJhemEgem9zdGHFgmEgd3Bpc2FuYSBuaWVwcmF3aWTFgm93by4gU3Byw7NidWogcG9ub3duaWUu'; ru = '0KTRgNCw0LfQsCDQstCy0LXQtNC10L3QsCDQvdC10LLQtdGA0L3Qvi4g0J/QvtC/0YDQvtCx0YPQudGC0LUg0YHQvdC+0LLQsC4=' }
   'press_install' = @{ en = 'UHJlc3MgYW55IGtleSB0byBJbnN0YWxs'; pl = 'TmFjacWbbmlqIGRvd29sbnkga2xhd2lzeiwgYWJ5IHphaW5zdGFsb3dhxIc='; ru = '0J3QsNC20LzQuNGC0LUg0LvRjtCx0YPRjiDQutC70LDQstC40YjRgyDQtNC70Y8g0YPRgdGC0LDQvdC+0LLQutC4' }
   'fetch_manifest' = @{ en = 'RG93bmxvYWRpbmcgbWFuaWZlc3QuLi4='; pl = 'UG9iaWVyYW5pZSBtYW5pZmVzdHUuLi4='; ru = '0JfQsNCz0YDRg9C30LrQsCDQvNCw0L3QuNGE0LXRgdGC0LAuLi4=' }
@@ -153,7 +153,8 @@ function Write-State($obj) {
     New-Item -ItemType Directory -Force -Path $script:StateDir | Out-Null
   }
   $json = $obj | ConvertTo-Json -Depth 6
-  [IO.File]::WriteAllText($script:StateFile, $json, [Text.Encoding]::UTF8)
+  $utf8NoBom = New-Object System.Text.UTF8Encoding -ArgumentList $false
+  [IO.File]::WriteAllText($script:StateFile, $json, $utf8NoBom)
 }
 
 function Array-Prop($obj, [string]$name) {
@@ -312,7 +313,9 @@ function Install-Modpack {
   try { $script:ProgressRow = [Console]::CursorTop } catch { $script:ProgressRow = 6 }
   for ($i = 0; $i -lt 6; $i++) { Write-Host '' }
   Draw-Progress
-  $staging = Join-Path $env:TEMP ('alpha11201_stage_' + [Guid]::NewGuid().ToString('N'))
+  $tempRoot = $env:TEMP
+  if (-not $tempRoot) { $tempRoot = [IO.Path]::GetTempPath() }
+  $staging = Join-Path $tempRoot ('alpha11201_stage_' + [Guid]::NewGuid().ToString('N'))
   New-Item -ItemType Directory -Force -Path $staging | Out-Null
   try {
     foreach ($f in $files) {
